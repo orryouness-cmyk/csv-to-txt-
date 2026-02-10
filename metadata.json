@@ -1,0 +1,5 @@
+{
+  "name": "Excel-to-TXT Offline Studio",
+  "description": "Un outil local pour générer des scripts d'automatisation Excel vers TXT sans dépendance cloud.",
+  "requestFramePermissions": []
+}
